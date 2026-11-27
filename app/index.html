@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real Deal Friday — Black Friday deals checked today</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <p class="kicker">Black Friday &middot; Friday 27 November 2026</p>
+  <h1><a href="#/">Real Deal Friday</a></h1>
+  <p class="tagline">Every deal on this board was found and price-checked today. Each one shows the sale price, the usual price, the store link, when it was checked, and an honest verdict on whether it is really a deal.</p>
+</header>
+<nav class="controls" id="controls" aria-label="Find a deal">
+  <label class="search">Search
+    <input id="q" type="search" placeholder="Try &ldquo;AirPods&rdquo;, &ldquo;Dyson&rdquo;, &ldquo;LEGO&rdquo;&hellip;" autocomplete="off">
+  </label>
+  <label>Category
+    <select id="cat"></select>
+  </label>
+  <label>Store
+    <select id="store"></select>
+  </label>
+  <label>Discount
+    <select id="minoff">
+      <option value="0">Any discount</option>
+      <option value="30">30% off or more</option>
+      <option value="50">50% off or more</option>
+      <option value="60">60% off or more</option>
+    </select>
+  </label>
+  <label>Sort
+    <select id="sort">
+      <option value="score">Best deal first</option>
+      <option value="off">Biggest % off</option>
+      <option value="save">Biggest saving ($)</option>
+      <option value="price">Lowest price</option>
+    </select>
+  </label>
+</nav>
+<main id="app"></main>
+<footer>
+  <h2>How this board is made</h2>
+  <p>An agent read Black Friday roundups published on 26&ndash;27 November 2026 and checked each price at the named store or in a deals source that names the store. Nothing here is invented: a deal lists its product, store, store link, sale price, usual price, discount and the time its price was checked.</p>
+  <p><strong>What the verdict means.</strong> <span class="v v-low">TRUE LOW</span> the source calls it the lowest price ever. <span class="v v-great">GREAT PRICE</span> a big cut at or near the lowest price seen. <span class="v v-solid">SOLID DEAL</span> a real discount with no low-price claim. <span class="v v-routine">ROUTINE SALE</span> a small cut, or a price that was lower before. Prices are in US dollars; check times are shown in UTC.</p>
+  <p>Deals change fast on Black Friday. Follow the store link to confirm the price before you buy &mdash; the check time on each deal says when it was last seen at that price.</p>
+</footer>
+</body>
+</html>
